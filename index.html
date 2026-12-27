@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clôture Pro SYSCOHADA : votre balance entre, votre bilan sort</title>
+<meta name="description" content="Logiciel Excel de clôture, 2 manuels, 171 cas corrigés, 21 modèles Word et 50 erreurs corrigées. De la balance au bilan d'ouverture, selon le SYSCOHADA révisé.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Clôture Pro SYSCOHADA : votre balance entre, votre bilan sort">
+<meta property="og:description" content="Le logiciel Excel, les manuels et les modèles pour vos travaux de fin d'exercice.">
+<meta property="og:url" content="https://afrique-eveil.github.io/Cloture-Pro-SYSCOHADA/">
+<meta property="og:image" content="https://afrique-eveil.github.io/Cloture-Pro-SYSCOHADA/partage.jpg">
+<link rel="canonical" href="https://afrique-eveil.github.io/Cloture-Pro-SYSCOHADA/">
+<link rel="icon" href="logo-afrohub.webp">
+<meta name="theme-color" content="#151921">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700;800&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--nuit:#0B2545;--encre:#14202e;--gris:#536273;--or:#E0A526;--or2:#F0BE4C;--vert:#13747D;--papier:#F5F7FA;--trait:#D5DDE6;--ok:#1C7A46}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{font:400 17px/1.6 "Public Sans",system-ui,sans-serif;color:var(--encre);background:#fff;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;height:auto;display:block}
+.w{max-width:1120px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:"Schibsted Grotesk",system-ui,sans-serif;letter-spacing:-.022em;line-height:1.1;text-wrap:balance}
+h2{font-size:clamp(29px,4.1vw,44px);font-weight:800;color:var(--nuit);max-width:19em}
+h3{font-size:20px;font-weight:700;color:var(--nuit);line-height:1.25}
+.in{color:var(--gris);max-width:40em;margin-top:14px;font-size:18px}
+section{padding:88px 0}
+.p{background:var(--papier)}
+.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.btn{display:inline-block;background:var(--or);color:#14171f;font-weight:700;font-size:18px;text-decoration:none;text-align:center;padding:17px 30px;border-radius:8px;transition:background .15s,transform .15s}
+.btn:hover{background:var(--or2)}.btn:active{transform:translateY(1px)}
+a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var(--vert);outline-offset:3px}
+.date{background:var(--or);color:#14171f;text-align:center;font-weight:600;font-size:15px;padding:9px 16px}
+header{background:#151921}
+header .w{display:flex;justify-content:space-between;align-items:center;padding-top:8px;padding-bottom:8px}
+header img{height:64px;width:auto}
+header a{color:#fff;font-weight:600;font-size:15px;text-underline-offset:5px;text-decoration-color:var(--or)}
+/* accueil */
+.hero{background:var(--nuit);color:#fff;padding:64px 0 0}
+.hero .g{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(38px,5.3vw,64px);font-weight:800;line-height:1.02}
+.hero h1 em{display:block;font-style:normal;color:var(--or2)}
+.hero p.l{font-size:19px;color:#D3DDE8;margin:24px 0 30px;max-width:33em}
+.hero .c{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+.hero .c b{font:800 32px/1 "Schibsted Grotesk",system-ui,sans-serif;white-space:nowrap}
+.hero .n{font-size:15px;color:#B5C4D4;margin-top:16px}
+.hero .b{filter:drop-shadow(0 26px 36px rgba(0,0,0,.45));width:100%;max-width:400px;margin:0 auto}
+.eg{margin-top:64px;background:#fff;color:var(--encre);border-radius:14px 14px 0 0;padding:26px 32px 30px;display:grid;grid-template-columns:1fr auto 1fr auto;gap:28px;align-items:end}
+.eg small{display:block;color:var(--gris);font-size:15px;margin-bottom:2px}
+.eg b{font:800 clamp(24px,3.2vw,36px)/1.1 "Schibsted Grotesk",system-ui,sans-serif;color:var(--nuit)}
+.eg i{font:800 34px/1 "Schibsted Grotesk",system-ui,sans-serif;color:var(--vert);font-style:normal;padding-bottom:3px}
+.eg .ok{background:#DDF3E5;color:var(--ok);font-weight:700;border-radius:8px;padding:10px 16px}
+.eg p{grid-column:1/-1;font-size:14px;color:var(--gris);margin-top:-12px}
+/* douleurs */
+.dl{display:grid;grid-template-columns:1fr 1fr;gap:0 56px;margin-top:40px}
+.dl div{border-top:1px solid var(--trait);padding:24px 0 28px}
+.dl p{color:var(--gris);margin-top:8px}
+.vir{font:700 clamp(22px,2.8vw,30px)/1.3 "Schibsted Grotesk",system-ui,sans-serif;color:var(--vert);max-width:27em;margin-top:28px;letter-spacing:-.015em}
+/* parcours */
+.pa{margin-top:48px;display:grid;gap:20px}
+.et{background:#fff;border:1px solid var(--trait);border-radius:12px;display:grid;grid-template-columns:.8fr 1.2fr;overflow:hidden}
+.et>div:first-child{padding:32px}.et>div:first-child p{color:var(--gris);margin-top:10px}
+.et .nb{font:800 17px "Schibsted Grotesk",system-ui,sans-serif;color:var(--vert);display:block;margin-bottom:8px}
+.et .x{background:#EDF2F7;padding:26px;display:flex;align-items:center;overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+.et table{background:#fff;border-radius:6px;overflow:hidden}
+.et th{background:var(--nuit);color:#fff;text-align:left;font-weight:600;padding:9px 12px}
+.et td{padding:9px 12px;border-bottom:1px solid #E4EAF0}
+.et td:nth-last-child(-n+2),.et th:nth-last-child(-n+2){text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.et td:first-child{font-weight:600}
+/* captures */
+.cap{display:grid;gap:44px;margin-top:48px}
+.cap figure{background:#fff;border:1px solid var(--trait);border-radius:10px;padding:14px}
+.cap figcaption{padding:14px 8px 4px}.cap figcaption p{color:var(--gris)}
+.cap img{width:100%}
+.d2{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start}
+/* contenu */
+.ct{margin-top:44px}
+.ct article{display:grid;grid-template-columns:150px 1fr 210px;gap:36px;align-items:center;border-top:1px solid var(--trait);padding:30px 0}
+.ct article:last-child{border-bottom:1px solid var(--trait)}
+.ct .q{font:800 50px/1 "Schibsted Grotesk",system-ui,sans-serif;color:var(--vert);letter-spacing:-.04em}
+.ct .q small{display:block;font:500 15px/1.35 "Public Sans",system-ui,sans-serif;color:var(--gris);letter-spacing:0;margin-top:6px}
+.ct p{color:var(--gris);margin-top:8px}
+.ct img{height:190px;width:auto;justify-self:end;border:1px solid var(--trait);border-radius:4px}
+/* comparaison */
+.tb{overflow-x:auto;margin-top:40px;border:1px solid var(--trait);border-radius:12px;background:#fff}
+.cp{min-width:640px;font-size:16px}
+.cp th,.cp td{padding:15px 18px;border-bottom:1px solid var(--trait);text-align:center}
+.cp tr:last-child td,.cp tr:last-child th{border-bottom:0}
+.cp th:first-child,.cp td:first-child{text-align:left;font-weight:500}
+.cp thead th{font-weight:600;color:var(--gris)}
+.cp th.o,.cp td.o{background:#E6F2F3;color:var(--nuit);font-weight:700}
+.cp thead th.o{background:var(--vert);color:#fff}
+/* extrait */
+.ex{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+.fi{background:#fff;border-radius:12px;padding:30px;border:1px solid var(--trait)}
+.fi p{margin-top:12px}.fi strong{color:var(--vert)}
+.fi table{margin-top:18px}.fi td,.fi th{padding:9px 8px;border-bottom:1px solid var(--trait);text-align:left}
+.fi td:nth-child(n+2),.fi th:nth-child(n+2){text-align:right;font-variant-numeric:tabular-nums}
+/* pour qui */
+.pq{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin-top:40px}
+.pq p{color:var(--gris);margin-top:8px}
+/* offre */
+.of{background:var(--nuit);color:#fff}
+.of h2{color:#fff}.of .g{display:grid;grid-template-columns:1fr 410px;gap:64px;align-items:center}
+.of ul{list-style:none;margin-top:28px}
+.of li{padding:13px 0 13px 34px;border-top:1px solid rgba(255,255,255,.17);position:relative;color:#E1E9F1}
+.of li:before{content:"";position:absolute;left:4px;top:21px;width:14px;height:7px;border:solid var(--or2);border-width:0 0 2.5px 2.5px;transform:rotate(-45deg)}
+.ca{background:#fff;color:var(--encre);border-radius:14px;padding:30px;text-align:center}
+.ca img{width:190px;margin:0 auto 18px}
+.ca .pr{font:800 52px/1 "Schibsted Grotesk",system-ui,sans-serif;color:var(--nuit);white-space:nowrap;letter-spacing:-.035em}
+.ca p{color:var(--gris);font-size:16px;margin:10px 0 20px}.ca .btn{display:block}.ca p.s{font-size:14px;margin:14px 0 0}
+s{color:var(--gris);font-weight:500}.hero .c s{color:#B5C4D4;font-size:20px}.hero .c span{display:flex;flex-direction:column;gap:3px}
+.lan{display:inline-block;background:#E6F2F3;color:var(--vert);font-weight:700;font-size:15px;border-radius:6px;padding:5px 12px;margin-bottom:12px}.ca .old{font-size:20px;margin-bottom:4px}
+.mn{border:1px solid var(--trait);border-width:1px 0;padding:14px 0;margin-bottom:20px}.mn small{display:block;font-size:14px;color:var(--gris);margin-bottom:8px}
+.mn div{display:flex;justify-content:center;gap:8px}.mn span{min-width:64px;background:var(--papier);border-radius:8px;padding:8px 6px;font-size:13px;color:var(--gris);line-height:1.2}.mn span b{display:block;font:800 28px/1.1 "Schibsted Grotesk",system-ui,sans-serif;color:var(--nuit);font-variant-numeric:tabular-nums}
+.st s{display:block;font-size:14px;line-height:1.2}[data-promo][hidden]{display:none!important}
+/* faq */
+details{border-top:1px solid var(--trait)}details:last-of-type{border-bottom:1px solid var(--trait)}
+summary{cursor:pointer;font-weight:600;font-size:18px;padding:20px 0;list-style:none;display:flex;justify-content:space-between;gap:20px}
+summary::-webkit-details-marker{display:none}summary:after{content:"+";font-size:26px;line-height:1;color:var(--vert)}
+details[open] summary:after{content:"–"}details p{color:var(--gris);padding:0 40px 22px 0;max-width:44em}
+.fin{text-align:center}.fin h2{margin:0 auto 28px}
+footer{background:#151921;color:#B9C2CE;font-size:14px;padding:32px 0}
+footer .w{display:grid;gap:12px}footer p{max-width:62em}
+.st{display:none}
+@media(max-width:880px){
+section{padding:60px 0}.hero{padding-top:36px}
+.hero .g,.et,.ex,.of .g,.d2{grid-template-columns:1fr;gap:32px}.et{gap:0}
+.hero .b{max-width:290px}.hero .c .btn{width:100%}
+.eg{grid-template-columns:1fr;gap:12px;margin-top:40px;padding:24px}.eg i{padding:0}.eg p{margin:0}.eg .ok{justify-self:start}
+.dl{grid-template-columns:1fr}.pq{grid-template-columns:1fr;gap:26px}
+.et>div:first-child{padding:24px}.et .x{padding:14px}.et table{font-size:14px}.et td,.et th{padding:8px}
+.cap figure{padding:6px}
+.ct article{grid-template-columns:1fr;gap:16px}.ct img{justify-self:start;height:170px}
+.cp{min-width:520px;font-size:15px}.cp th,.cp td{padding:12px 8px}.cp th:first-child,.cp td:first-child{width:168px;padding-left:12px}
+footer{padding-bottom:104px}
+.st{display:flex;position:fixed;inset:auto 0 0 0;background:#fff;border-top:1px solid var(--trait);padding:10px 16px;align-items:center;justify-content:space-between;gap:14px;z-index:5;transition:transform .2s}
+.st.h{transform:translateY(110%)}.st b{font:800 21px "Schibsted Grotesk",system-ui,sans-serif;color:var(--nuit);white-space:nowrap}.st .btn{padding:13px 18px;font-size:16px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+<!-- Meta Pixel : Prodigito -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1356915392738345');
+fbq('track','PageView');
+fbq('track','ViewContent',{content_name:'Clôture Pro SYSCOHADA',content_ids:['prd_fdew3l2z'],content_type:'product',value:6900,currency:'XOF'});
+</script>
+</head>
+<body>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1356915392738345&ev=PageView&noscript=1" alt=""></noscript>
+<div class="date" id="date">Travaux de fin d’exercice : préparez votre dossier de clôture</div>
+<header><div class="w"><img src="logo-afrohub.webp" width="580" height="460" alt="AfroHub"><a href="#offre">Voir l’offre</a></div></header>
+<main>
+<div class="hero"><div class="w">
+<div class="g">
+<div>
+<h1>Votre balance entre. <em>Votre bilan sort.</em></h1>
+<p class="l">Clôture Pro prépare vos écritures d’inventaire, votre bilan, votre compte de résultat et votre bilan d’ouverture dans Excel, selon le SYSCOHADA révisé. Avec les manuels et les modèles pour justifier chaque étape.</p>
+<div class="c"><a class="btn" data-checkout href="https://e-mindset.mychariow.shop/prd_fdew3l2z/checkout">Obtenir Clôture Pro</a><span><s class="num" data-promo>15&nbsp;000&nbsp;F&nbsp;CFA</s><b>6&nbsp;900&nbsp;F&nbsp;CFA</b></span></div>
+<p class="n"><span data-promo>Tarif de lancement jusqu’au 10 janvier 2027. </span>Paiement unique, sans abonnement. Accès dès le paiement confirmé.</p>
+</div>
+<img class="b" src="boite.webp" width="840" height="1033" fetchpriority="high" alt="Coffret Clôture Pro SYSCOHADA révisé">
+</div>
+<div class="eg">
+<div><small>Total de l’actif</small><b class="num">67&nbsp;533&nbsp;668</b></div><i aria-label="égal">=</i>
+<div><small>Total du passif</small><b class="num">67&nbsp;533&nbsp;668</b></div><span class="ok">23 contrôles sur 23</span>
+<p>Résultat du dossier exemple fourni avec le logiciel (entreprise fictive).</p>
+</div>
+</div></div>
+
+<section><div class="w">
+<h2>Chaque année, la clôture prend trop de temps</h2>
+<div class="dl">
+<div><h3>Des fichiers partout</h3><p>Un tableau pour les stocks, un autre pour les amortissements, un troisième pour les congés. Et rien ne se parle.</p></div>
+<div><h3>Un bilan qui refuse de s’équilibrer</h3><p>Vous cherchez pendant des heures une écriture oubliée ou passée dans le mauvais sens.</p></div>
+<div><h3>Un doute sur le compte à utiliser</h3><p>Écart de conversion, créance douteuse, charge constatée d’avance : vous rouvrez le cours à chaque fois.</p></div>
+<div><h3>Des pièces manquantes au contrôle</h3><p>Le procès-verbal, la lettre à la banque ou la décision d’affectation n’ont jamais été rédigés.</p></div>
+</div>
+<p class="vir">Un manuel vous explique la clôture. Clôture Pro vous l’explique, puis fait les calculs avec vous.</p>
+</div></section>
+
+<section class="p"><div class="w">
+<h2>Saisissez une seule fois. Le reste se remplit.</h2>
+<p class="in">Voici un vrai parcours, tiré du dossier exemple fourni avec le logiciel.</p>
+<div class="pa">
+<div class="et"><div><span class="nb">1</span><h3>Collez votre balance</h3><p>Les comptes, les soldes de l’année et ceux de l’année précédente. Le logiciel signale les doublons et les déséquilibres.</p></div>
+<div class="x"><table><tr><th>Compte</th><th>Débit</th><th>Crédit</th></tr><tr><td>311 Marchandises</td><td>9&nbsp;800&nbsp;000</td><td></td></tr><tr><td>4111 Clients</td><td>11&nbsp;240&nbsp;000</td><td></td></tr><tr><td>701 Ventes</td><td></td><td>97&nbsp;800&nbsp;000</td></tr></table></div></div>
+<div class="et"><div><span class="nb">2</span><h3>Remplissez les outils utiles</h3><p>Caisse, banques, stocks, immobilisations, clients, congés, provisions, devises. Laissez vides ceux qui ne vous concernent pas.</p></div>
+<div class="x"><table><tr><th>Clients douteux</th><th>Dépréciation utile</th><th>À ajouter</th></tr><tr><td>Boutique Espoir</td><td>650&nbsp;000</td><td>400&nbsp;000</td></tr></table></div></div>
+<div class="et"><div><span class="nb">3</span><h3>Récupérez les écritures</h3><p>Le journal d’inventaire se prépare tout seul, avec les comptes, les débits et les crédits.</p></div>
+<div class="x"><table><tr><th>Écriture</th><th>Débit</th><th>Crédit</th></tr><tr><td>6594 Charges pour dépréciations</td><td>400&nbsp;000</td><td></td></tr><tr><td>491 Dépréciations des clients</td><td></td><td>400&nbsp;000</td></tr><tr><td>6593 Dépréciation des stocks</td><td>300&nbsp;000</td><td></td></tr><tr><td>391 Dépréciations des stocks</td><td></td><td>300&nbsp;000</td></tr></table></div></div>
+<div class="et"><div><span class="nb">4</span><h3>Lisez vos états financiers</h3><p>Bilan, compte de résultat et flux de trésorerie sont à jour. Puis le logiciel prépare les à-nouveaux et les extournes du nouvel exercice.</p></div>
+<div class="x"><table><tr><th>État</th><th>N-1</th><th>N</th></tr><tr><td>Chiffre d’affaires</td><td>87&nbsp;700&nbsp;000</td><td>101&nbsp;851&nbsp;233</td></tr><tr><td>Résultat net</td><td>7&nbsp;330&nbsp;000</td><td>10&nbsp;618&nbsp;599</td></tr></table></div></div>
+</div>
+</div></section>
+
+<section><div class="w">
+<h2>Regardez à l’intérieur du logiciel</h2>
+<p class="in">Des feuilles réelles du dossier exemple, telles quelles. Touchez une image pour l’ouvrir en grand.</p>
+<div class="cap">
+<figure><a href="capture-tableau-de-bord.webp" target="_blank" rel="noopener" title="Ouvrir en grand"><img src="capture-tableau-de-bord.webp" width="1379" height="926" loading="lazy" alt="Tableau de bord du logiciel avec chiffre d’affaires, résultat, trésorerie et graphiques"></a><figcaption><h3>Tableau de bord</h3><p>L’essentiel du dossier et l’avancement de votre clôture sur une seule feuille.</p></figcaption></figure>
+<div class="d2">
+<figure><a href="capture-bilan.webp" target="_blank" rel="noopener" title="Ouvrir en grand"><img src="capture-bilan.webp" width="1445" height="927" loading="lazy" alt="Bilan actif et passif équilibré"></a><figcaption><h3>Bilan</h3><p>Brut, amortissements et net, comparés à l’année précédente.</p></figcaption></figure>
+<figure><a href="capture-journal.webp" target="_blank" rel="noopener" title="Ouvrir en grand"><img src="capture-journal.webp" width="1420" height="926" loading="lazy" alt="Journal des écritures d’inventaire"></a><figcaption><h3>Journal d’inventaire</h3><p>Les écritures prêtes à recopier dans votre logiciel comptable.</p></figcaption></figure>
+<figure><a href="capture-controles.webp" target="_blank" rel="noopener" title="Ouvrir en grand"><img src="capture-controles.webp" width="1451" height="926" loading="lazy" alt="Liste des 23 contrôles automatiques"></a><figcaption><h3>23 contrôles automatiques</h3><p>En cas d’écart, la feuille vous dit où chercher.</p></figcaption></figure>
+<figure><a href="capture-ratios.webp" target="_blank" rel="noopener" title="Ouvrir en grand"><img src="capture-ratios.webp" width="1459" height="926" loading="lazy" alt="Analyse financière avec 16 indicateurs"></a><figcaption><h3>Analyse financière</h3><p>16 indicateurs, avec leur explication en clair.</p></figcaption></figure>
+</div>
+</div>
+</div></section>
+
+<section class="p"><div class="w">
+<h2>Tout ce qu’il faut pour finir le dossier</h2>
+<div class="ct">
+<article><div class="q">38<small>feuilles reliées entre elles</small></div><div><h3>Le logiciel Excel</h3><p>Une version vierge pour vos dossiers et une version exemple déjà remplie. Avec une check-list de 73 tâches, le calcul indicatif de l’impôt et l’affectation du résultat. Sans macro à activer.</p></div><img src="capture-compte-de-resultat.webp" width="1014" height="1371" loading="lazy" alt="Feuille du compte de résultat"></article>
+<article><div class="q">116<small>cas corrigés</small></div><div><h3>Manuel 1 : réussir la clôture des comptes</h3><p>42 chapitres courts : la règle, la méthode, les écritures, les pièges à éviter et la question que poserait un contrôleur.</p></div><img src="page-manuel.webp" width="744" height="1053" loading="lazy" alt="Page du manuel 1 sur les amortissements"></article>
+<article><div class="q">55<small>cas corrigés</small></div><div><h3>Manuel 2 : réussir le bilan d’ouverture</h3><p>24 chapitres pour ouvrir l’exercice, créer une entreprise, reprendre un fonds ou remettre une comptabilité en ordre.</p></div><img src="manuel-ouverture.webp" width="744" height="1053" loading="lazy" alt="Couverture du manuel 2"></article>
+<article><div class="q">50<small>erreurs corrigées</small></div><div><h3>Le guide de dépannage</h3><p>Partez de ce que vous voyez dans vos comptes. Le guide donne la cause, l’écriture à passer et le moyen de ne plus recommencer.</p></div><img src="page-erreurs.webp" width="744" height="1053" loading="lazy" alt="Page du guide des 50 erreurs"></article>
+<article><div class="q">21<small>modèles modifiables</small></div><div><h3>Le dossier Word</h3><p>Procès-verbaux de caisse et d’inventaire, lettres aux banques et aux clients, rapport de gestion, convocation et procès-verbal d’assemblée.</p></div><img src="modele-word.webp" width="744" height="1053" loading="lazy" alt="Modèle Word de procès-verbal d’inventaire"></article>
+</div>
+</div></section>
+
+<section><div class="w">
+<h2>Pourquoi pas un simple manuel, ou vos tableaux habituels ?</h2>
+<div class="tb"><table class="cp">
+<thead><tr><th>Ce que vous obtenez</th><th class="o">Clôture Pro</th><th>Un manuel seul</th><th>Des tableaux séparés</th></tr></thead>
+<tbody>
+<tr><td>Les règles expliquées avec des cas corrigés</td><td class="o">171 cas</td><td>Oui</td><td>Non</td></tr>
+<tr><td>Les calculs faits à partir de vos chiffres</td><td class="o">Oui</td><td>Non</td><td>En partie</td></tr>
+<tr><td>Les écritures reportées dans le bilan</td><td class="o">Automatique</td><td>Non</td><td>À la main</td></tr>
+<tr><td>Le contrôle de l’équilibre et des écarts</td><td class="o">23 contrôles</td><td>Non</td><td>À la main</td></tr>
+<tr><td>Les à-nouveaux et les extournes préparés</td><td class="o">Oui</td><td>Non</td><td>Rarement</td></tr>
+<tr><td>Les documents à faire signer</td><td class="o">21 modèles</td><td>Rarement</td><td>Non</td></tr>
+</tbody></table></div>
+</div></section>
+
+<section class="p"><div class="w ex">
+<div><h2>Un extrait du guide, pour vous faire une idée</h2><p class="in">C’est l’erreur n° 29. Les 49 autres suivent la même présentation, courte et directe.</p></div>
+<div class="fi"><h3>Assurance annuelle entièrement passée en charge</h3>
+<p><strong>Le signe.</strong> L’assurance augmente alors que le contrat n’a pas changé.</p>
+<p><strong>La cause.</strong> La part de l’année suivante n’a pas été retirée.</p>
+<p><strong>La correction.</strong> 960&nbsp;000 payés le 1er avril : trois mois concernent l’année suivante.</p>
+<table><tr><th>Compte</th><th>Débit</th><th>Crédit</th></tr><tr><td>476 Charges constatées d’avance</td><td>240&nbsp;000</td><td></td></tr><tr><td>6251 Assurances</td><td></td><td>240&nbsp;000</td></tr></table></div>
+</div></section>
+
+<section><div class="w">
+<h2>Conçu pour ceux qui doivent rendre un dossier propre</h2>
+<div class="pq">
+<div><h3>Comptables et cabinets</h3><p>Une même méthode pour chaque dossier client, avec les contrôles et les justificatifs au même endroit.</p></div>
+<div><h3>Chefs comptables et DAF</h3><p>Une vue claire de l’avancement, des écarts à traiter et des chiffres à présenter à la direction.</p></div>
+<div><h3>Étudiants et jeunes diplômés</h3><p>Un dossier complet déjà rempli et 171 cas corrigés pour passer de la théorie à la pratique.</p></div>
+</div>
+</div></section>
+
+<section class="of" id="offre"><div class="w g">
+<div><h2>Le pack complet, un seul paiement</h2>
+<ul><li>Logiciel Excel de clôture : version vierge et version exemple</li><li>Manuel de la clôture des comptes, 42 chapitres</li><li>Manuel du bilan d’ouverture, 24 chapitres</li><li>Guide des 50 erreurs et leurs corrections</li><li>21 modèles Word modifiables</li><li>Fichiers réutilisables pour vos prochains exercices</li></ul></div>
+<div class="ca"><img src="boite.webp" width="840" height="1033" loading="lazy" alt="Coffret Clôture Pro"><div data-promo><span class="lan">Tarif de lancement</span><div class="old"><s class="num">15&nbsp;000&nbsp;F&nbsp;CFA</s></div></div><div class="pr">6&nbsp;900&nbsp;F&nbsp;CFA</div><p>Paiement unique, sans abonnement</p><div class="mn" data-promo><small>Le prix passe à 15&nbsp;000&nbsp;F&nbsp;CFA dans</small><div role="timer"><span><b data-t="0">00</b>jours</span><span><b data-t="1">00</b>heures</span><span><b data-t="2">00</b>min</span><span><b data-t="3">00</b>sec</span></div></div><a class="btn" data-checkout href="https://e-mindset.mychariow.shop/prd_fdew3l2z/checkout">Obtenir Clôture Pro</a><p class="s">Paiement sécurisé par Chariow : mobile money ou carte, selon votre pays.</p></div>
+</div></section>
+
+<section><div class="w" style="max-width:840px">
+<h2 style="margin-bottom:32px">Vos questions avant de commander</h2>
+<details><summary>Comment vais-je recevoir le pack ?</summary><p>Après le paiement, Chariow vous donne un PDF à télécharger. Ce PDF contient le bouton qui ouvre votre dossier avec tous les fichiers.</p></details>
+<details><summary>Est-ce adapté à mon pays ?</summary><p>Le pack suit le SYSCOHADA révisé, commun aux pays de l’OHADA. Les taux d’impôt et de TVA se règlent dans la feuille « Paramètres » : un taux d’impôt indicatif est proposé pour 9 pays, et vous saisissez le vôtre pour les autres. Vérifiez toujours les taux en vigueur.</p></details>
+<details><summary>Le logiciel produit-il la liasse fiscale officielle ?</summary><p>Non. Il prépare les chiffres du bilan, du compte de résultat, des flux de trésorerie et de plusieurs notes. Vous les reportez ensuite dans la liasse exigée par votre administration.</p></details>
+<details><summary>Quel matériel faut-il ?</summary><p>Un ordinateur avec Microsoft Excel. Les manuels PDF se lisent aussi sur téléphone. Le logiciel n’utilise aucune macro.</p></details>
+<details><summary>Je débute en comptabilité. Vais-je m’en sortir ?</summary><p>Les manuels reprennent chaque étape avec des exemples chiffrés, et la version exemple montre un dossier terminé. Il est préférable de connaître déjà les bases : débit, crédit et balance.</p></details>
+<details><summary>Puis-je l’utiliser pour plusieurs entreprises ?</summary><p>Oui, pour vos propres dossiers : faites une copie du fichier vierge pour chaque entreprise et chaque année. La revente et le partage du pack ne sont pas autorisés.</p></details>
+<details><summary>Ai-je encore besoin d’un expert-comptable ?</summary><p>Clôture Pro vous aide à préparer le travail. Il ne remplace pas l’avis d’un professionnel, surtout pour les choix fiscaux et les comptes soumis à certification.</p></details>
+</div></section>
+
+<section class="p fin"><div class="w"><h2>Votre prochaine clôture peut commencer avec un dossier déjà prêt</h2><a class="btn" data-checkout href="https://e-mindset.mychariow.shop/prd_fdew3l2z/checkout">Obtenir Clôture Pro à 6&nbsp;900&nbsp;F&nbsp;CFA</a></div></section>
+</main>
+<footer><div class="w"><p>© 2026 AfroHub. Tous droits réservés.</p><p>Outil d’aide à la clôture et support pédagogique. Les entreprises citées en exemple sont fictives. Ce site n’est pas affilié à l’OHADA, à Microsoft ou à Meta.</p></div></footer>
+<div class="st" id="st"><div><s class="num" data-promo>15&nbsp;000&nbsp;F&nbsp;CFA</s><b>6&nbsp;900&nbsp;F&nbsp;CFA</b></div><a class="btn" data-checkout href="https://e-mindset.mychariow.shop/prd_fdew3l2z/checkout">Obtenir le pack</a></div>
+<script>
+(function(){
+var d=document.getElementById('date'),n=new Date(),f=new Date(2026,11,31),j=Math.round((f-new Date(n.getFullYear(),n.getMonth(),n.getDate()))/864e5);
+if(j>1)d.textContent='Exercice 2026 : clôture dans '+j+' jours';
+else if(j===1)d.textContent='Exercice 2026 : clôture demain';
+else if(j===0)d.textContent='Exercice 2026 : clôture aujourd’hui';
+else if(j>-150)d.textContent='Exercice 2026 clos : place aux travaux d’inventaire';
+// Fin réelle du tarif de lancement : 10 janvier 2027 à 23 h 59 (heure du Bénin)
+var FIN=Date.parse('2027-01-10T23:59:59+01:00'),T=document.querySelectorAll('[data-t]'),h;
+function tic(){var r=Math.floor((FIN-Date.now())/1000);
+if(r<=0){document.querySelectorAll('[data-promo]').forEach(function(e){e.hidden=true});clearInterval(h);return}
+var v=[Math.floor(r/86400),Math.floor(r%86400/3600),Math.floor(r%3600/60),r%60];T.forEach(function(e,i){e.textContent=(v[i]<10?'0':'')+v[i]})}
+h=setInterval(tic,1000);tic();
+var o=document.getElementById('offre'),s=document.getElementById('st');
+if('IntersectionObserver' in window)new IntersectionObserver(function(e){s.classList.toggle('h',e[0].isIntersecting)},{threshold:.15}).observe(o);
+document.querySelectorAll('[data-checkout]').forEach(function(a){a.addEventListener('click',function(){try{fbq('track','InitiateCheckout',{content_name:'Clôture Pro SYSCOHADA',content_ids:['prd_fdew3l2z'],content_type:'product',value:6900,currency:'XOF'})}catch(e){}})});
+})();
+</script>
+</body>
+</html>
